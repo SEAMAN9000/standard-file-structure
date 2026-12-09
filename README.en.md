@@ -14,6 +14,8 @@ Three things tend to happen when you build projects with an AI over time: delive
 
 It handles two things only: which folder a file goes in, and how it is registered so it can be found. It has no say over what the files contain or which tool writes them.
 
+Boundary: this skill only makes sure files can be found; it does not make sure they get read. `brief/`, `plan/` and `log/` are fixed places to keep things, and installing this skill does not make the AI read the goals, plans and logs before each piece of work. If you want that, add a line asking for it to the project's instruction file, or pair this skill with another tool.
+
 ✅ A good fit:
 
 - You are creating a project and want a fixed structure from day one.
